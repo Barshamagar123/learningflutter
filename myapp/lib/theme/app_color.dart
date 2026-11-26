@@ -19,4 +19,11 @@ static const Color primaryEnd=Color(0xFF2563EB);
 
 
 static const RadialGradient backgroundGradient= RadialGradient(center: Alignment(0.85,-1.0), radius:1.7, colors:[bg1,bg2,bg3,bg4,bg5,bg6]);
+static const bottomLeftGlow=RadialGradient(center: Alignment(-1.0, 1.0),radius :1.1,colors:[bg1,bg2,bg3,bg4, Color(0x00052D88)]);
+
+static const LinearGradient primaryGradient=LinearGradient(
+  begin:Alignment.centerLeft,
+  end:Alignment.centerRight,
+  colors:[primaryStart,primaryEnd],
+   );
 }

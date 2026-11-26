@@ -7,7 +7,8 @@ class LearnText extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('ABC COMPANY'),
+   
+    title: const Text('ABC COMPANY'),
         leading: const Icon(Icons.menu),
         centerTitle: true,
         actions: const [
@@ -15,19 +16,31 @@ class LearnText extends StatelessWidget {
           Icon(Icons.notifications),
         ],
       ),
+body:Padding(
+  padding:const EdgeInsets.all(30),
 
-      body: Center(
-        child: SizedBox(
-          width: 200,
-          child: TextField(
-            decoration: const InputDecoration(
-              hintText: "Enter your name",
-              labelText: "Name",
-              border: OutlineInputBorder(),
-            ),
-          ),
-        ),
-      ),
-    );
+ child: SizedBox(
+width: 300,
+  
+  child: TextField(
+  decoration:InputDecoration(
+    hintText:"enter your name",
+    border:OutlineInputBorder(),
+  prefixIcon: const Padding(padding: EdgeInsets.only(left: 10,right:8),
+  child: Text('hehe'),),
+  prefixIconConstraints: const BoxConstraints(
+  minWidth: 0,
+  minHeight: 0,
+),
+    // prefixIcon:Icon(Icons.menu),
+    suffixIcon:Icon(Icons.notifications),
+   
+  )
+  )
+  )
+)
+);
+    
+    
   }
 }
